@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: #0e1320;
+  color: #e9eef2;
+  font-family: ui-rounded, "Segoe UI", system-ui, sans-serif;
+}
+
+h1 {
+  color: #7fe0d0;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
+p {
+  color: #9fb0bf;
+}
